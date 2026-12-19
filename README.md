@@ -18,7 +18,7 @@ Scan paper, open PDF, Word, PowerPoint and Excel files, and edit PDFs in one lig
 <br>
 
 ### [Download the APK](https://release-assets.githubusercontent.com/github-production-release-asset/1475909212/932de1a4-e812-4bbd-9d6a-8b9b1a15dae7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T10%3A12%3A40Z&rscd=attachment%3B+filename%3Dapp-release.apk&rsct=application%2Fvnd.android.package-archive&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T09%3A12%3A36Z&ske=2026-12-19T10%3A12%3A40Z&sks=b&skv=2018-11-09&sig=6TEJbBDunUhcETNnBEmPW4%2Fw5oU3mdmd%2BRaQyqgAMm8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3MzM1NiwibmJmIjoxNzk3NjcxNTU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.wikBET7Yh_6m2GFknyFju63SL7Ha4H1RHVOmS-S_QlU&response-content-disposition=attachment%3B%20filename%3Dapp-release.apk&response-content-type=application%2Fvnd.android.package-archive)
-### [Releases](https://github.com/zain-the-npc/NPC-Scanner-CV-Sem-Project/releases/latest)
+### [Releases](https://github.com/zain-the-npc/NPC-Docs/releases/latest)
 
 <br>
 
@@ -68,7 +68,7 @@ NPC Docs started as a scanner-only app (v1.0). Version 2.0 turns it into a compl
 
 ## Install
 
-1. Download `app-release.apk` from the [latest release](https://github.com/zain-the-npc/NPC-Scanner-CV-Sem-Project/releases/latest).
+1. Download `app-release.apk` from the [latest release](https://github.com/zain-the-npc/NPC-Docs/releases/latest).
 2. Open it on your phone and tap **Install**. Allow "install unknown apps" if Android asks.
 3. Open **NPC Docs**.
 
