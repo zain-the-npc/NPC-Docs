@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="npc_ink">#121212</color>
-    <color name="npc_charcoal">#1E1E1E</color>
-    <color name="npc_yellow">#FFC400</color>
-    <color name="npc_cream">#FFF8E7</color>
-    <color name="npc_icon_bg">#121212</color>
+    <color name="npc_paper">#FFFFFF</color>
+    <color name="npc_accent">#0A0A0A</color>
+    <color name="npc_icon_bg">#0A0A0A</color>
 </resources>

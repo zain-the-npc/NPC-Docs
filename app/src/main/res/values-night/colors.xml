@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="npc_paper">#000000</color>
+    <color name="npc_accent">#F5F5F5</color>
+    <color name="npc_icon_bg">#0A0A0A</color>
+</resources>

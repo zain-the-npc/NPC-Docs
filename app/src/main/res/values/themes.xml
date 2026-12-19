@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <style name="Theme.DocScanner" parent="android:Theme.Material.NoActionBar">
-        <item name="android:windowBackground">@color/npc_ink</item>
+        <item name="android:windowBackground">@color/npc_paper</item>
         <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:navigationBarColor">@android:color/transparent</item>
     </style>
 
     <style name="Theme.DocScanner.Starting" parent="Theme.SplashScreen">
-        <item name="windowSplashScreenBackground">@color/npc_ink</item>
-        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_icon</item>
+        <item name="windowSplashScreenBackground">@color/npc_paper</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_blank</item>
         <item name="postSplashScreenTheme">@style/Theme.DocScanner</item>
     </style>
 </resources>
