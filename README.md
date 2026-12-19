@@ -65,17 +65,6 @@ NPC Docs started as a scanner-only app (v1.0). Version 2.0 turns it into a compl
 
 <br>
 
-## Install
-
-1. Download `app-release.apk` from the [latest release](https://github.com/zain-the-npc/NPC-Scanner-CV-Sem-Project/releases/latest).
-2. Open it on your phone and tap **Install**. Allow "install unknown apps" if Android asks.
-3. Open **NPC Docs**.
-
-**Requirements:** Android 7.0 or newer, ARM (nearly every phone and tablet).
-Exported files are saved to `Downloads/NPC Docs`.
-
-<br>
-
 ## Build from source
 
 ```bash
